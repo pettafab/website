@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Download PettaFab</title>
+<meta name="description" content="Download the PettaFab app for Mac, Windows or Linux. You need an invite to link your computer.">
+<meta name="theme-color" content="#121416">
+<link rel="canonical" href="https://pettafab.com/download/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/v3.css?v=20261128-4">
+<link rel="stylesheet" href="../assets/download.css?v=20261128-4">
+<script src="../assets/download.js?v=20261128-4" defer></script>
+</head>
+<body>
+<svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 18 18"><rect x="1.75" y="1.75" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="10.25" y="1.75" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.75" y="10.25" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="9.5" y="9.5" width="7.5" height="7.5" rx="2" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="dl" viewBox="0 0 16 16"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+  <section class="stage dl-stage" aria-labelledby="h1">
+    <header class="bar">
+      <a class="wordmark" href="../" aria-label="PettaFab, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>PettaFab</span></a>
+      <nav class="nav" aria-label="Main">
+        <a class="nav-link" href="./" aria-current="page">Download</a>
+        <a class="nav-cta" href="https://app.pettafab.com/join">Join the network</a>
+      </nav>
+    </header>
+    <div class="intro dl-intro">
+      <h1 id="h1">Download <span>PettaFab.</span></h1>
+      <p class="invite">You need an invite to link your computer: <a href="https://app.pettafab.com/join">join the network first</a>.</p>
+      <p class="detected" id="detected" hidden></p>
+    </div>
+  </section>
+
+  <section class="platforms" aria-label="Installers">
+    <article class="os" id="os-mac" aria-labelledby="mac-h">
+      <h2 id="mac-h">Mac</h2>
+      <div class="files">
+        <div class="file" data-id="mac-arm64">
+          <a class="dl-btn" href="#" data-file="mac-arm64"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>Apple Silicon</b><small>macOS 14 or later · .pkg</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="mac-arm64"></code></p>
+        </div>
+        <div class="file" data-id="mac-intel">
+          <a class="dl-btn" href="#" data-file="mac-intel"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>Intel</b><small>macOS 12 or later · .pkg</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="mac-intel"></code></p>
+        </div>
+      </div>
+      <ul class="notes">
+        <li>Signed and notarized by Apple. Open the .pkg and follow the installer.</li>
+        <li>On macOS 12, update Safari to 16.2 or later first. The 2013 Mac Pro is not supported.</li>
+        <li>Not sure which Mac you have? Apple menu → About This Mac: “Chip” means Apple Silicon, “Processor” means Intel.</li>
+      </ul>
+    </article>
+
+    <article class="os" id="os-windows" aria-labelledby="win-h">
+      <h2 id="win-h">Windows</h2>
+      <div class="files">
+        <div class="file" data-id="windows-x64">
+          <a class="dl-btn" href="#" data-file="windows-x64"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>x64</b><small>Windows 10 or 11 · .msi</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="windows-x64"></code></p>
+        </div>
+        <div class="file" data-id="windows-arm64">
+          <a class="dl-btn" href="#" data-file="windows-arm64"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>ARM64</b><small>Windows 11 on ARM · .msi</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="windows-arm64"></code></p>
+        </div>
+      </div>
+      <ul class="notes">
+        <li>The installer is not code-signed yet, so SmartScreen may say “Windows protected your PC”. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+      </ul>
+    </article>
+
+    <article class="os" id="os-linux" aria-labelledby="linux-h">
+      <h2 id="linux-h">Linux</h2>
+      <div class="files">
+        <div class="file" data-id="linux-amd64">
+          <a class="dl-btn" href="#" data-file="linux-amd64"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>amd64</b><small>Debian and Ubuntu · .deb</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="linux-amd64"></code></p>
+        </div>
+        <div class="file" data-id="linux-arm64">
+          <a class="dl-btn" href="#" data-file="linux-arm64"><svg aria-hidden="true"><use href="#dl"/></svg><span><b>arm64</b><small>Debian and Ubuntu · .deb</small></span></a>
+          <span class="badge">Recommended for this computer</span>
+          <p class="sum"><span class="sum-k">SHA-256</span> <code data-sum="linux-arm64"></code></p>
+        </div>
+      </div>
+      <ul class="notes">
+        <li>Install with <code>sudo apt install ./PettaFab-linux-amd64.deb</code> (or the arm64 file), then link this computer with <code>sudo pettafab-link</code>.</li>
+      </ul>
+    </article>
+
+    <aside class="verify" aria-labelledby="verify-h">
+      <h2 id="verify-h">Check your download</h2>
+      <p>Compare the file’s SHA-256 with the one shown above.</p>
+      <dl>
+        <dt>Mac</dt><dd><code>shasum -a 256 PettaFab-mac-arm64.pkg</code></dd>
+        <dt>Windows</dt><dd><code>Get-FileHash .\PettaFab-windows-x64.msi</code></dd>
+        <dt>Linux</dt><dd><code>sha256sum PettaFab-linux-amd64.deb</code></dd>
+      </dl>
+      <p class="mem">About 8 GB of memory is needed for today’s model.</p>
+      <p class="all"><a href="https://github.com/pettafab/downloads/releases/latest">All files and release notes on GitHub</a></p>
+    </aside>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Pilot: pay uses a test network until a legal review is complete. Contributions are measured for future token eligibility.</p>
+  <p>© 2026 PettaFab</p>
+</footer>
+</body>
+</html>

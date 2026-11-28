@@ -1,0 +1,55 @@
+/* Download page, on top of v3.css */
+.dl-stage { padding-bottom: clamp(48px, 7vw, 88px); }
+.dl-stage::before { top: 120%; }
+.dl-intro { margin-top: clamp(32px, 6vw, 72px); }
+.dl-intro h1 { font-size: clamp(40px, 6.4vw, 84px); line-height: 1; letter-spacing: -0.045em; }
+.invite { margin: 22px auto 0; max-width: 620px; color: var(--st-ink-2); font-size: clamp(16px, 1.6vw, 19px); }
+.invite a { color: var(--petrol); font-weight: 600; text-underline-offset: 3px; }
+.detected { margin: 14px auto 0; font: 600 12px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--petrol); }
+
+.platforms { max-width: 1180px; margin: 0 auto; padding: clamp(48px, 7vw, 88px) clamp(16px, 4vw, 48px) clamp(64px, 8vw, 104px); display: grid; gap: 20px; }
+.os { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 12px 32px; padding: 28px 0; border-top: 1px solid var(--line); }
+.os h2 { font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -0.03em; line-height: 1.1; }
+.files { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.file { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.dl-btn {
+  display: flex; align-items: center; gap: 16px; min-height: 76px; padding: 14px 22px;
+  border-radius: 18px; border: 1px solid var(--line); background: transparent; color: var(--ink); text-decoration: none;
+  transition: border-color 200ms var(--ease), background 200ms var(--ease), transform 200ms var(--ease);
+}
+.dl-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+.dl-btn svg { width: 24px; height: 24px; flex: none; color: var(--accent); }
+.dl-btn span { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.dl-btn b { font: 650 19px/1.15 var(--display); letter-spacing: -0.02em; }
+.dl-btn small { font-size: 13.5px; color: var(--ink-3); }
+.badge { display: none; position: absolute; top: -10px; right: 16px; padding: 5px 10px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font: 650 10.5px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.file.is-mine .badge { display: block; }
+.file.is-mine .dl-btn { background: var(--accent); border-color: var(--accent); color: var(--on-accent); box-shadow: 0 14px 40px -14px oklch(0.5 0.095 200 / 0.7); }
+.file.is-mine .dl-btn svg, .file.is-mine .dl-btn small { color: var(--on-accent); opacity: 0.95; }
+.file.is-mine .badge { background: var(--ink); color: var(--bg); }
+.sum { font-size: 12px; color: var(--ink-3); display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+.sum-k { font: 600 10.5px/1 var(--mono); letter-spacing: 0.08em; flex: none; }
+.sum code { font: 500 11.5px/1.4 var(--mono); overflow-wrap: anywhere; color: var(--ink-2); }
+.sum code.pending { color: var(--ink-3); font-style: italic; }
+.notes { grid-column: 2; list-style: none; display: grid; gap: 6px; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+.notes li { padding-left: 16px; position: relative; }
+.notes li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 5px; height: 5px; border-radius: 1.5px; background: var(--accent); }
+.notes code, .verify code { font: 500 13px/1.4 var(--mono); background: var(--accent-soft); padding: 2px 6px; border-radius: 5px; overflow-wrap: anywhere; }
+.verify { margin-top: 8px; padding: 26px 28px; border-radius: 18px; border: 1px solid var(--line); display: grid; gap: 12px; }
+.verify h2 { font-size: 20px; letter-spacing: -0.02em; }
+.verify p { color: var(--ink-2); font-size: 15px; }
+.verify dl { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 8px 16px; margin: 0; font-size: 14px; }
+.verify dt { font: 600 11px/1.9 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.verify dd { margin: 0; }
+.verify .mem { font-size: 14px; color: var(--ink-3); }
+
+@media (max-width: 860px) {
+  .os { grid-template-columns: 1fr; }
+  .notes { grid-column: 1; }
+}
+@media (max-width: 600px) {
+  .files { grid-template-columns: 1fr; }
+  .verify dl { grid-template-columns: 1fr; gap: 2px; }
+  .verify dd { margin-bottom: 8px; }
+}
+.verify .all a { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
