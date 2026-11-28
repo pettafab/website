@@ -2,12 +2,12 @@
 var DOWNLOADS = {
   base: "https://github.com/pettafab/downloads/releases/latest/download/",
   files: {
-    "mac-arm64":     { file: "PettaFab-mac-arm64.pkg",     sha256: "647a62427c43b7f23febe09692e79660b60298d62368e9365227bcb0f9ea16a4", version: "0.1.11" },
-    "mac-intel":     { file: "PettaFab-mac-intel.pkg",     sha256: "d89460fe6383755dad6b7fc15a3acfeef7b579baed81ad6c152d2c059b18b592", version: "0.1.11" },
-    "windows-x64":   { file: "PettaFab-windows-x64.msi",   sha256: "1d895f47897d3a5c27ee8d03876d874cff445efc228187cb4030e7616e3d8460", version: "" },
-    "windows-arm64": { file: "PettaFab-windows-arm64.msi", sha256: "23a8f6c06b829f0a5a34e7555f321353250a2a276d58065b397bcd88e8a6f5dd", version: "" },
-    "linux-amd64":   { file: "PettaFab-linux-amd64.deb",   sha256: "eaf77876663bbbe333a29e1a4adbc59d1a61fa33b346833c7aa7973ca1decab2", version: "0.1.10" },
-    "linux-arm64":   { file: "PettaFab-linux-arm64.deb",   sha256: "fdf08053b48f9fc6837438d41161c865fd816c3de3bedf3afe2e4de1f2628f88", version: "0.1.10" }
+    "mac-arm64":     { file: "PettaFab-mac-arm64.pkg",     sha256: "cdf98df2cc50c184a518ee1d6eb301fa126e7649e42ebdf1f6ef572871ec2d42", version: "0.1.12" },
+    "mac-intel":     { file: "PettaFab-mac-intel.pkg",     sha256: "03802c1bec33afe73fbf09fea3bfa3e9878eeaeffc9134bf5e7f0e12d11d2f13", version: "0.1.12" },
+    "windows-x64":   { file: "PettaFab-windows-x64.msi",   sha256: "4129765578471c8c2024f559bb2b55e5a1d276741ef405de7962adf3935c1a9d", version: "0.1.12" },
+    "windows-arm64": { file: "PettaFab-windows-arm64.msi", sha256: "19edc617222b1e63183a315eb4d2a908c2ec01cf69ed7500ed18eb610cbf188e", version: "0.1.12" },
+    "linux-amd64":   { file: "PettaFab-linux-amd64.deb",   sha256: "b66ac4f15a334a3bd5d08757f6127ee603c79242ce0a9f3da50d761d52f135a5", version: "0.1.12" },
+    "linux-arm64":   { file: "PettaFab-linux-arm64.deb",   sha256: "7c994a986d7e08fd4abecdaffb634e84e3aaf3d587c1582b578c87113114a574", version: "0.1.12" }
   }
 };
 
